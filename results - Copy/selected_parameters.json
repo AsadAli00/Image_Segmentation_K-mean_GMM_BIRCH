@@ -1,0 +1,25 @@
+{
+  "k": 20,
+  "k_candidates": [
+    3,
+    4,
+    8,
+    12,
+    20
+  ],
+  "k_selection_metric": "mean validation mIoU across the three color-only algorithms; ties prefer smaller K",
+  "selected_spatial_lambda_by_method": {
+    "kmeans": 1.0,
+    "gmm": 1.0,
+    "birch": 1.0
+  },
+  "lambda_selection_metric": "mean validation mIoU with one-to-one Hungarian region matching",
+  "seed": 42,
+  "max_side": 160,
+  "boundary_tolerance_resized_pixels": 2,
+  "methods": [
+    "kmeans",
+    "gmm",
+    "birch"
+  ]
+}

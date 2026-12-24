@@ -1,0 +1,23 @@
+
+
+.giti
+gnore
+# Python cache files and local environments
+__pycache__/
+*.py[cod]
+**/.venv/
+**/venv/
+**/myenv/
+**/cvenv/
+**/env-seg/
+
+# Large datasets
+**/BSDS500/
+**/dogs37/
+**/dogs37.zip
+**/cifar-10-batches-py/
+**/*.tgz
+**/*.tar.gz
+
+# Assignment briefs and lecture PDFs
+*.pdf

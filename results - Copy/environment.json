@@ -1,0 +1,9 @@
+{
+  "python": "3.14.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.10.0",
+  "scikit_image": "0.26.0",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2"
+}
